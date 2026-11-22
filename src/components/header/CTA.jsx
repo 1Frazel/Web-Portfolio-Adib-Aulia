@@ -1,6 +1,7 @@
 import React from 'react'
-import CV from '../../assets/CV M ADIB AULIA NURKHAFIF.pdf'
 import { trackEvent } from '../../utils/analytics'
+
+const CV_URL = 'https://bit.ly/m-adib-aulia-cv'
 
 const CTA = ({ onNavigateUiUx }) => {
   const uiuxHref = `${import.meta.env.BASE_URL}ui-ux`
@@ -20,13 +21,14 @@ const CTA = ({ onNavigateUiUx }) => {
   return (
     <div className='cta'>
         <a
-          href={CV}
-          download
+          href={CV_URL}
+          target="_blank"
+          rel="noopener noreferrer"
           className='btn'
           onClick={() =>
             trackEvent('cv_download_click', {
               source: 'main_hero',
-              file_name: 'CV M ADIB AULIA NURKHAFIF.pdf',
+              target_url: CV_URL,
             })
           }
         >
