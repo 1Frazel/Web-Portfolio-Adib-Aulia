@@ -5,12 +5,15 @@
   "private": true,
   "dependencies": {
     "@emailjs/browser": "^3.11.0",
+    "@fontsource-variable/bricolage-grotesque": "^6.0.3",
+    "@fontsource-variable/hanken-grotesk": "^6.0.2",
     "posthog-js": "^1.438.21",
     "react": "^18.2.0",
     "react-dom": "^18.2.0",
     "react-icons": "^4.9.0",
     "react-toastify": "^10.0.5",
-    "swiper": "^12.1.4"
+    "swiper": "^12.1.4",
+    "transition-style": "^0.1.4"
   },
   "scripts": {
     "predeploy": "npm run build",
